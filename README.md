@@ -1,39 +1,62 @@
-<h1 align="center">Hi, I’m Md Masud Azhar</h1>
+<h1 align="center">Md Masud Azhar</h1>
 
 <p align="center">
-  <img src="./profile-banner.svg" width="960" alt="Md Masud Azhar. Backend, full-stack and applied AI." />
+  <img src="./profile-banner.svg" width="960" alt="Md Masud Azhar: backend, full-stack and applied AI." />
 </p>
+
+<p align="center"><strong>B.Tech CSE '25 · Python / Java / SQL · Bengaluru, India</strong></p>
 
 <p align="center">
-  <a href="https://masud2119.github.io/developer-portfolio/"><strong>Portfolio ↗</strong></a>
-  &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/md-masud-azhar-6110a3252"><strong>LinkedIn ↗</strong></a>
+  <a href="https://masud2119.github.io/developer-portfolio/"><strong>Portfolio</strong></a> ·
+  <a href="https://www.linkedin.com/in/masudazhar1/"><strong>LinkedIn</strong></a>
 </p>
 
-I’m a 2025 B.Tech CSE graduate in Bengaluru, focused on **backend engineering and full-stack development**. At Ardent Computech, I built Django REST APIs backed by MySQL. In healthcare operations at Conduent, I manage cases through resolution and document escalations and handoffs. That experience shapes the software I want to work on: tools that make it easy to see what happened, what’s blocked, and who acts next.
+## 01 · About
 
-**Open to junior software engineering, backend, and full-stack opportunities in Bengaluru or remote within India.**
+I'm a 2025 Computer Science and Engineering graduate pursuing junior software engineering, backend, full-stack and application support opportunities. I enjoy building maintainable applications, working with relational data, and troubleshooting problems from the first report through resolution.
 
-## Selected work
+## 02 · Career journey
 
-### Blood Bank System · Django project
-A web app for managing donor records and making blood-bank information easier to find. A starting point for reviewing how I approach application workflows and relational data.  
-`Python` · `Django` · `SQL` · [Source code ↗](https://github.com/masud2119/Blood-bank-system)
+| Role | Focus |
+| :--- | :--- |
+| **Conduent · Healthcare Operations Specialist** | Jul 2026 – present · Case ownership, escalation handling, CRM documentation and SLA discipline |
+| **Ardent Computech · Software Development Internship** | Python, Django, REST APIs and MySQL |
+| **Sister Nivedita University · B.Tech CSE** | Graduated 2025 |
 
-### HirePilot AI · Full-stack pilot
-A self-hostable workspace for importing job listings, reviewing résumés and tracking application status. This pilot does not submit applications automatically.  
-`Next.js` · `FastAPI` · `PostgreSQL` · [Source code ↗](https://github.com/masud2119/hirepilot-ai)
+## 03 · Technical toolkit
 
-### PolicyLens · Applied AI demo
-An IT-policy Q&A demo that retrieves evidence, shows its sources and abstains when it can’t find enough support. The repository includes a small synthetic benchmark for comparing retrieval approaches.  
-`TF-IDF` · `Retrieval evaluation` · `JavaScript` · [Source code ↗](https://github.com/masud2119/policylens-ml)
+| Area | Tools |
+| :--- | :--- |
+| Programming | `Python` `Java` `JavaScript` `SQL` |
+| Backend | `Django` `Flask` `REST APIs` `MySQL` |
+| Frontend | `React.js` `HTML5` `CSS3` |
+| Developer workflow | `Git` `GitHub` `Postman` |
+| Current learning focus | Azure fundamentals, backend engineering and problem-solving |
 
-### DataGate · Data quality demo
-A browser-based CSV checker that catches missing values, duplicate keys and invalid numbers without uploading the CSV to a server.  
-`JavaScript` · `CSV validation` · `Node.js tests` · [Source code ↗](https://github.com/masud2119/datagate-csv)
+## 04 · Selected projects
 
-## Tools I work with
+| Project | What it demonstrates | Explore |
+| :--- | :--- | :--- |
+| **Blood Bank System** | Django web app: donor records, application workflows and relational data | [Code](https://github.com/masud2119/Blood-bank-system) |
+| **New Bokaro Travels** | React web development and travel-oriented user experience | [Code](https://github.com/masud2119/New-bokaro-travell-s) |
+| **DataGate** · portfolio demo | Browser-side CSV quality checks and validation reports | [Code](https://github.com/masud2119/datagate-csv) · [Live demo](https://masud2119.github.io/datagate-csv/) |
+| **PolicyLens** · portfolio demo | Policy retrieval, evidence display and evaluation with synthetic data | [Code](https://github.com/masud2119/policylens-ml) · [Live demo](https://masud2119.github.io/policylens-ml/) |
+| **HirePilot AI** · pilot | Full-stack job tracking and résumé-review prototype; manual submission workflow | [Code](https://github.com/masud2119/hirepilot-ai) |
 
-**Backend** · Python, Django, Flask, REST APIs, MySQL  
-**Frontend** · JavaScript, React, HTML, CSS  
-**Workflow** · Git, GitHub, Postman, API testing
+## 05 · Education & professional strengths
+
+- **B.Tech, Computer Science and Engineering**, Sister Nivedita University (2025).
+- Technical internship experience in Python/Django and relational databases.
+- Professional experience in structured problem-solving, documentation, customer communication and operational case management.
+
+For current repository activity, see GitHub's native contribution history below.
+
+## 06 · Let's connect
+
+I'm open to entry-level software engineering, backend development, full-stack engineering, QA and genuine technical/application support roles in India.
+
+- [LinkedIn](https://www.linkedin.com/in/masudazhar1/)
+- [Developer portfolio](https://masud2119.github.io/developer-portfolio/)
+- [Email](mailto:masudazhar131@gmail.com)
+
+<p align="center">Thanks for visiting my GitHub profile.</p>
